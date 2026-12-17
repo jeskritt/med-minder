@@ -21,7 +21,7 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
-          version: "0.11.8"
+          version: "0.13.17"
 
       - name: Install backend dependencies
         run: cd backend && uv sync --frozen --extra dev
@@ -35,7 +35,7 @@ jobs:
           node-version: "24"
 
       - name: Install pnpm
-        run: npm install -g pnpm@10.33.2
+        run: npm install -g pnpm@10.34.10
 
       - name: Install frontend dependencies
         run: cd frontend && pnpm install --frozen-lockfile
@@ -60,7 +60,7 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
-          version: "0.11.8"
+          version: "0.13.17"
 
       - name: Install backend dependencies
         run: cd backend && uv sync --frozen --extra dev
@@ -74,7 +74,7 @@ jobs:
           node-version: "24"
 
       - name: Install pnpm
-        run: npm install -g pnpm@10.33.2
+        run: npm install -g pnpm@10.34.10
 
       - name: Install frontend dependencies
         run: cd frontend && pnpm install --frozen-lockfile
@@ -113,7 +113,7 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
-          version: "0.11.8"
+          version: "0.13.17"
 
       - name: Install Postgres client tools
         run: |
@@ -144,7 +144,7 @@ jobs:
           node-version: "24"
 
       - name: Install pnpm
-        run: npm install -g pnpm@10.33.2
+        run: npm install -g pnpm@10.34.10
 
       - name: Install dependencies
         run: cd frontend && pnpm install --frozen-lockfile
@@ -166,7 +166,7 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
-          version: "0.11.8"
+          version: "0.13.17"
 
       - name: Export locked backend dependencies
         run: >-
@@ -184,7 +184,7 @@ jobs:
           node-version: "24"
 
       - name: Install pnpm
-        run: npm install -g pnpm@10.33.2
+        run: npm install -g pnpm@10.34.10
 
       - name: Install frontend dependencies
         run: cd frontend && pnpm install --frozen-lockfile
@@ -206,7 +206,7 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
-          version: "0.11.8"
+          version: "0.13.17"
 
       - name: Install backend dependencies
         run: cd backend && uv sync --frozen --extra dev
@@ -217,7 +217,7 @@ jobs:
           node-version: "24"
 
       - name: Install pnpm
-        run: npm install -g pnpm@10.33.2
+        run: npm install -g pnpm@10.34.10
 
       - name: Install frontend dependencies
         run: cd frontend && pnpm install --frozen-lockfile
