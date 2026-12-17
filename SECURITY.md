@@ -94,8 +94,8 @@ consolidated record. Key controls currently in place:
 - **Audit log** — every privileged admin action (web **and** CLI) appends one
   append-only `admin_audit_log` row recording changed field *names* only,
   never secret values.
-- **Dependency auditing** — `pip-audit` and `pnpm audit` run in CI, with
-  Dependabot watching pip/npm/actions.
+- **Dependency auditing** — `pip-audit` (against `backend/uv.lock`) and
+  `pnpm audit` run in CI, paired with GitHub Dependabot security alerts.
 
 ## Supported versions
 
