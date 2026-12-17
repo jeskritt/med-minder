@@ -1,6 +1,6 @@
 FROM python:3.14-slim
 
-COPY --from=ghcr.io/astral-sh/uv:0.11.8 /uv /uvx /usr/local/bin/
+COPY --from=ghcr.io/astral-sh/uv:0.13.17 /uv /uvx /usr/local/bin/
 
 ENV PYTHONTZPATH="" \
     UV_NO_CACHE=1 \

@@ -20,7 +20,7 @@ FROM node:24-slim AS frontend-build
 WORKDIR /frontend
 
 # Pin pnpm to the version that produced frontend/pnpm-lock.yaml.
-RUN corepack enable && corepack prepare pnpm@10.33.2 --activate
+RUN corepack enable && corepack prepare pnpm@10.34.10 --activate
 
 # Install deps first (cached unless the manifest/lockfile change).
 COPY frontend/package.json frontend/pnpm-lock.yaml ./
@@ -36,7 +36,7 @@ RUN pnpm build
 # ---------------------------------------------------------------------------
 FROM python:3.14-slim AS runtime
 
-COPY --from=ghcr.io/astral-sh/uv:0.11.8 /uv /uvx /usr/local/bin/
+COPY --from=ghcr.io/astral-sh/uv:0.13.17 /uv /uvx /usr/local/bin/
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONTZPATH="" \
